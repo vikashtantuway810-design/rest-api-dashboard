@@ -82,7 +82,7 @@ https://linkedin.com/in/vikash-tantuway-257486403
 ## Screenshots
 
 ### Dashboard
-![Dashboard]
+![Dashboard](./screenshots/dashboard.jpeg)
 
 ### GET Request
 ![GET Request]
