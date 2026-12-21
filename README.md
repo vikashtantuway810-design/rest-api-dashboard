@@ -30,6 +30,16 @@ React.js, JavaScript and Axios.
 - CSS
 - REST APIs
 
+
+## 🚀 Live Demo
+
+[View Live REST API Dashboard](https://rest-api-dashboard-git-main-vikash-9efd.vercel.app/)
+
+## 💻 Source Code
+
+[GitHub Repository](https://github.com/vikashtantuway810-design/rest-api-dashboard)
+
+
 ## Installation
 
 Clone the repository:
