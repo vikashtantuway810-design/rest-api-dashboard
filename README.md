@@ -78,3 +78,14 @@ https://github.com/vikashtantuway810-design
 
 LinkedIn:
 https://linkedin.com/in/vikash-tantuway-257486403
+
+## Screenshots
+
+### Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
+### GET Request
+![GET Request](./screenshots/get-request.png)
+
+### POST Request
+![POST Request](./screenshots/post-request.png)
