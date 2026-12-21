@@ -1,0 +1,144 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 35px 20px;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+  color: #1e293b;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+header h1 {
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #64748b;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  gap: 25px;
+}
+
+.request-panel,
+.response-panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.request-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input,
+select,
+textarea {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.request-controls input {
+  flex: 1;
+  min-width: 0;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 22px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  font-family: monospace;
+}
+
+.status {
+  display: inline-block;
+  padding: 10px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 20px;
+  border-radius: 8px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.error-message {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .request-controls {
+    flex-wrap: wrap;
+  }
+
+  .request-controls input {
+    flex-basis: 100%;
+  }
+}
+
+
+.history-item {
+  padding: 15px;
+  margin-top: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.history-item strong {
+  color: #2563eb;
+}
+
+.history-item p {
+  color: #475569;
+  font-size: 13px;
+}
+
+.history-item span {
+  font-size: 13px;
+  color: #166534;
+}
+
+.response-panel button {
+  margin-bottom: 12px;
+}
