@@ -88,4 +88,4 @@ https://linkedin.com/in/vikash-tantuway-257486403
 ![GET Request](src/screenshots/get-request.png.jpeg)
 
 ### POST Request
-![POST Request](./screenshots/post-request.jpeg)
+![POST Request](src/screenshots/post-request.png.jpeg)
